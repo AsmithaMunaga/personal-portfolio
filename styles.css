@@ -15,7 +15,11 @@
 .button-primary{color:#fff;background:var(--blue);box-shadow:0 12px 25px rgba(220,38,38,.18)}
 .button-outline{border-color:var(--blue)}
 .about,.projects,.project-card,.site-footer{background:#fff}
-.skills,.contact,.focus-card{background:var(--pale)}
+.skills,.focus-card{background:var(--pale)}
+.skills{background:#fff}
+.contact{background:var(--navy);color:#fff}
+.contact .section-title,.contact-details strong,.contact-form label{color:#fff}
+.contact p,.contact-details a,.contact-form small{color:#CBD5E1}
 .focus-card{border-color:var(--line)}
 .focus-item>b{background:#fff;color:var(--blue)}
 .tags span,.skill-columns>div:nth-child(2) .tags span,.skill-columns>div:nth-child(3) .tags span,.skill-columns>div:nth-child(4) .tags span{border:1px solid #F87171;background:#FEF2F2;color:#B91C1C}
